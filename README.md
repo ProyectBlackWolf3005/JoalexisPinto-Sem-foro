@@ -1,39 +1,38 @@
-# Hello World with React boilerplate
+# Semáforo con React
 
-Start coding a react application
+Esta aplicación simula un semáforo interactivo con luces roja, amarilla y verde.
 
-> If you are working locally instead of using codespaces or gitpod, please follow [local installation steps](#local-installation-skip-if-you-are-working-on-codespaces-or-gitpod) and come back to this part of the readme.
+Al hacer clic sobre una luz, esta se selecciona y brilla, mientras que las demás dejan de estar activas. El estado del color seleccionado se maneja usando el hook `useState`.
 
-## How to start coding?
+---
 
-- Install the packages with `$ npm install`.
-- Run the webpack server with `$ npm run start`
+## Funcionalidades
 
-You can update the `styles/index.css` or `js/index.js` depending on your needs.
-Add more files into your, `./src/js/components` or styles folder as you need them.
+- Semáforo con tres luces: rojo, amarillo y verde.
+- Cambio de luz activa al hacer clic en la luz o en en botón para alternar entre rojo, amarillo y verde.el botón.
+- Uso de `useState` para manejar el estado del componente.
+- Renderizado con `ReactDOM.createRoot`.
+- Botón para añadir una luz extra de color púrpura.
 
-## Local Installation (skip if you are working on codespaces or gitpod)
+---
 
-Download the boilerplate using git
+## Cómo ejecutar el proyecto
 
+1. Clona o descarga este repositorio:
+
+```bash
+$git clone https://github.com/ProyectBlackWolf3005/JoalexisPinto-Sem-foro.git
 ```
-$ git clone https://github.com/4GeeksAcademy/react-hello.git
-$ cd react-hello
+
+2. Desde la terminal:
+
+```bash
+npm install
+npm run start
 ```
 
-## Publish your website!
+3. Abre el navegador en la dirección indicada por Vite (normalmente `http://localhost:3000`).
 
-This boilerplate is 100% compatible with the free [github pages](https://pages.github.com/) and [vercel](https://vercel.com/) hosting.
+---
 
-It takes just 2 minutes to deploy, [click here to start the process](https://4geeks.com/docs/start/deploy-to-render-com).
-
-## Other features
-
-- Automatic Code Formatting: Use of [Prettier](https://prettier.io/) for automatic code indentation and formatting.
-- Error reporting: Use of [eslint](https://eslint.org/) for better error reporting.
-
-### Contributors
-
-This template was built as part of the 4Geeks Academy [Coding Bootcamp](https://4geeksacademy.com/us/coding-bootcamp) by [Alejandro Sanchez](https://twitter.com/alesanchezr) and many other contributors. Find out more about our [Full Stack Developer Course](https://4geeksacademy.com/us/coding-bootcamps/part-time-full-stack-developer), and [Data Science Bootcamp](https://4geeksacademy.com/us/coding-bootcamps/datascience-machine-learning).
-
-You can find other templates and resources like this at the [school github page](https://github.com/4geeksacademy/).
+**Autor:** Joalexis Pinto
